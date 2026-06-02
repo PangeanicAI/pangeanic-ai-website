@@ -1,0 +1,170 @@
+{
+  "language": {
+    "name": "Filipino",
+    "native_name": "Filipino",
+    "iso_639_3": "fil",
+    "language_family": "Austronesian",
+    "sub_family": "Malayo-Polynesian",
+    "writing_systems": [
+      "Latin Script"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "estimated_speakers": "80-90 million"
+  },
+  "seo": {
+    "primary_keyword": "Filipino datasets for AI training",
+    "secondary_keywords": [
+      "Filipino NLP datasets",
+      "Tagalog datasets",
+      "Filipino speech datasets",
+      "Filipino AI datasets",
+      "Filipino ASR datasets",
+      "Filipino speech corpus",
+      "Filipino LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 2,
+    "audio_datasets": 2,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "fil_audio_001",
+      "name": "Filipino (Philippines) Call Center Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "Call Center",
+      "size": "103 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Filipino call center audio dataset featuring dual-speaker conversations, dual-channel recordings, and 24+ kHz sampling rate.",
+      "use_cases": [
+        "Call Center AI",
+        "Speech Analytics",
+        "Automatic Speech Recognition",
+        "Customer Support Automation",
+        "Conversational AI"
+      ]
+    },
+    {
+      "id": "fil_audio_002",
+      "name": "Filipino (Philippines) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "166 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Filipino general-domain audio dataset with single-speaker and dual-speaker recordings, mono and dual-channel audio, and 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Multilingual AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Call Center AI",
+    "Speech Analytics",
+    "Conversational AI",
+    "Large Language Models"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Latin Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Austronesian language with rich affixation and focus system",
+    "special_features": [
+      "Frequent English code-switching",
+      "Taglish usage",
+      "Rich verbal morphology",
+      "High digital language adoption"
+    ]
+  },
+  "linguistic_challenges": [
+    "Code-switching between Filipino and English",
+    "Regional lexical variation",
+    "Informal digital language usage",
+    "Limited large-scale annotated corpora",
+    "Underrepresentation in multilingual foundation models"
+  ],
+  "industry_applications": [
+    "Business Process Outsourcing",
+    "Customer Support Automation",
+    "Speech Technology",
+    "Voice AI",
+    "Education Technology",
+    "Financial Services",
+    "Localization"
+  ],
+  "related_languages": [
+    "Cebuano",
+    "Ilocano",
+    "Malay",
+    "Indonesian",
+    "Javanese"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Philippines"
+    ],
+    "localization_need": "Strong demand for Filipino-language speech technologies across customer support, government, and digital services.",
+    "digital_growth": "Rapid growth of AI adoption, voice interfaces, and multilingual customer service platforms."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Filipino is one of the official languages of the Philippines.",
+      "Filipino is widely used in government, education, media, and digital communications.",
+      "Code-switching between Filipino and English is common in everyday speech.",
+      "The Philippines is one of the world's largest business process outsourcing markets.",
+      "Speech datasets are essential for building Filipino ASR, TTS, and conversational AI systems."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Filipino AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Filipino datasets used for?",
+      "answer": "Filipino datasets are used for speech recognition, voice assistants, conversational AI, speech analytics, and multilingual AI model training."
+    },
+    {
+      "question": "Why are Filipino datasets important for AI?",
+      "answer": "Filipino is spoken by tens of millions of people and plays a major role in customer support, digital services, and multilingual communications across Southeast Asia."
+    },
+    {
+      "question": "What Filipino datasets are available?",
+      "answer": "Available datasets include call center speech datasets and general-domain speech datasets for ASR, TTS, conversational AI, and speech analytics."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

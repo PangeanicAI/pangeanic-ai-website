@@ -1,0 +1,156 @@
+{
+  "language": {
+    "name": "Uzbek",
+    "native_name": "Oʻzbek",
+    "iso_639_3": "uzb",
+    "language_family": "Turkic",
+    "sub_family": "Karluk",
+    "writing_systems": [
+      "Latin Script",
+      "Cyrillic Script"
+    ],
+    "countries": [
+      "Uzbekistan",
+      "Afghanistan",
+      "Tajikistan",
+      "Kyrgyzstan",
+      "Kazakhstan"
+    ],
+    "estimated_speakers": "35-40 million"
+  },
+  "seo": {
+    "primary_keyword": "Uzbek datasets for AI training",
+    "secondary_keywords": [
+      "Uzbek NLP datasets",
+      "Uzbek speech datasets",
+      "Uzbek AI datasets",
+      "Uzbek ASR datasets",
+      "Uzbek speech corpus",
+      "Uzbek language resources",
+      "Uzbek LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 1,
+    "audio_datasets": 1,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "uzb_audio_001",
+      "name": "Uzbek (Uzbekistan) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "68 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Uzbek speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio at 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Conversational AI",
+    "Speech Analytics",
+    "Large Language Models",
+    "Language Preservation"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Latin Script and Cyrillic Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Agglutinative language with extensive suffixation",
+    "special_features": [
+      "Member of the Karluk branch of Turkic languages",
+      "Uses both Latin and Cyrillic scripts",
+      "Rich vowel harmony influences",
+      "Major Central Asian language"
+    ]
+  },
+  "linguistic_challenges": [
+    "Script normalization between Latin and Cyrillic",
+    "Limited annotated NLP resources",
+    "Morphologically rich word forms",
+    "Named entity normalization challenges",
+    "Dialectal variation",
+    "Underrepresentation in multilingual foundation models"
+  ],
+  "industry_applications": [
+    "Speech Technology",
+    "Government Services",
+    "Education Technology",
+    "Localization",
+    "Digital Inclusion",
+    "Voice AI",
+    "Customer Support Automation"
+  ],
+  "related_languages": [
+    "Kazakh",
+    "Kyrgyz",
+    "Turkmen",
+    "Uyghur",
+    "Turkish"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Uzbekistan"
+    ],
+    "localization_need": "Strong demand for Uzbek-language AI solutions across government, education, telecommunications, and digital services.",
+    "digital_growth": "Rapid growth of digital transformation initiatives and AI adoption across Central Asia."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Uzbek is the official language of Uzbekistan.",
+      "Uzbek belongs to the Karluk branch of the Turkic language family.",
+      "Uzbek is one of the most widely spoken languages in Central Asia.",
+      "Modern Uzbek is written primarily in the Latin alphabet, although Cyrillic remains in use.",
+      "Speech datasets are essential for developing Uzbek ASR, TTS, and conversational AI systems."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Uzbek AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Uzbek datasets used for?",
+      "answer": "Uzbek datasets are used for speech recognition, text-to-speech, voice assistants, conversational AI, and multilingual language technologies."
+    },
+    {
+      "question": "Why are Uzbek datasets important for AI?",
+      "answer": "Uzbek is one of Central Asia's largest languages, making high-quality datasets essential for building localized AI systems and expanding multilingual technology coverage."
+    },
+    {
+      "question": "What Uzbek datasets are available?",
+      "answer": "Available datasets include general-domain speech datasets for ASR, TTS, voice assistants, speech analytics, and conversational AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

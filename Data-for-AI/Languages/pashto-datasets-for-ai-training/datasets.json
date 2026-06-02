@@ -1,0 +1,153 @@
+{
+  "language": {
+    "name": "Pashto",
+    "native_name": "پښتو",
+    "iso_639_3": "pus",
+    "language_family": "Indo-European",
+    "sub_family": "Eastern Iranian",
+    "writing_systems": [
+      "Pashto Arabic Script"
+    ],
+    "countries": [
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "estimated_speakers": "50-60 million"
+  },
+  "seo": {
+    "primary_keyword": "Pashto datasets for AI training",
+    "secondary_keywords": [
+      "Pashto NLP datasets",
+      "Pashto speech datasets",
+      "Pashto AI datasets",
+      "Pashto ASR datasets",
+      "Pashto speech corpus",
+      "Pashto language resources",
+      "Pashto LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 1,
+    "audio_datasets": 1,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "pus_audio_001",
+      "name": "Pashto (Pakistan) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "61 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Pashto speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio at 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Conversational AI",
+    "Speech Analytics",
+    "Large Language Models",
+    "Language Preservation"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Pashto Arabic Script",
+    "script_direction": "Right-to-left",
+    "morphology": "Moderately inflected Eastern Iranian language",
+    "special_features": [
+      "Rich consonant inventory",
+      "Distinct Pashto alphabet",
+      "Multiple regional dialects",
+      "Cross-border language"
+    ]
+  },
+  "linguistic_challenges": [
+    "Dialect variation between Afghanistan and Pakistan",
+    "Orthographic inconsistencies",
+    "Limited annotated NLP resources",
+    "Scarcity of high-quality speech datasets",
+    "Named entity normalization challenges",
+    "Underrepresentation in multilingual foundation models"
+  ],
+  "industry_applications": [
+    "Speech Technology",
+    "Government Services",
+    "Education Technology",
+    "Localization",
+    "Digital Inclusion",
+    "Voice AI",
+    "Customer Support Automation"
+  ],
+  "related_languages": [
+    "Persian",
+    "Dari",
+    "Balochi",
+    "Kurdish",
+    "Urdu"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Afghanistan",
+      "Pakistan"
+    ],
+    "localization_need": "Growing demand for Pashto-language AI systems across education, public services, media, and telecommunications.",
+    "digital_growth": "Increasing adoption of localized digital services and multilingual AI technologies across Pashto-speaking regions."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Pashto is one of the official languages of Afghanistan and a major language of Pakistan.",
+      "Pashto belongs to the Eastern Iranian branch of the Indo-European language family.",
+      "Pashto is spoken by more than 50 million people across Afghanistan and Pakistan.",
+      "Speech datasets are essential for developing Pashto ASR, TTS, and conversational AI systems.",
+      "Pashto remains underrepresented in global AI training datasets compared with major world languages."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Pashto AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Pashto datasets used for?",
+      "answer": "Pashto datasets are used for speech recognition, text-to-speech, voice assistants, conversational AI, and multilingual language technologies."
+    },
+    {
+      "question": "Why are Pashto datasets important for AI?",
+      "answer": "Pashto is spoken by tens of millions of people yet remains underrepresented in AI training data, making high-quality datasets essential for inclusive language technologies."
+    },
+    {
+      "question": "What Pashto datasets are available?",
+      "answer": "Available datasets include general-domain speech datasets for ASR, TTS, voice assistants, speech analytics, and conversational AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

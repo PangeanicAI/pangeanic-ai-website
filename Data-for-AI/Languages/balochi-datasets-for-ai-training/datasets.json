@@ -1,0 +1,155 @@
+{
+  "language": {
+    "name": "Balochi",
+    "native_name": "بلۆچی",
+    "iso_639_3": "bal",
+    "language_family": "Iranian",
+    "sub_family": "Western Iranian",
+    "writing_systems": [
+      "Arabic Script",
+      "Latin Script"
+    ],
+    "countries": [
+      "Pakistan",
+      "Iran",
+      "Afghanistan"
+    ],
+    "estimated_speakers": "8-10 million"
+  },
+  "seo": {
+    "primary_keyword": "Balochi datasets for AI training",
+    "secondary_keywords": [
+      "Balochi NLP datasets",
+      "Balochi speech datasets",
+      "Balochi language resources",
+      "Balochi AI datasets",
+      "Balochi ASR datasets",
+      "Balochi machine learning datasets",
+      "Balochi LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 1,
+    "audio_datasets": 1,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "bal_audio_001",
+      "name": "Balochi (Balochistan) Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "158 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Balochi speech dataset recorded in Balochistan. Contains mono and dual-channel recordings with single-speaker and multi-speaker conversations suitable for speech AI development.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Speech Foundation Models",
+        "Voice Assistants",
+        "Speech Analytics",
+        "Language Preservation"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Speech Analytics",
+    "Multilingual AI",
+    "Large Language Models",
+    "Language Documentation"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Arabic and Latin Scripts",
+    "script_direction": "Right-to-left (Arabic Script)",
+    "morphology": "Moderately inflected Iranian language",
+    "special_features": [
+      "Multiple regional dialects",
+      "Cross-border language",
+      "Low-resource language",
+      "Arabic-script orthography variation"
+    ]
+  },
+  "linguistic_challenges": [
+    "Limited digital language resources",
+    "Dialect diversity across Pakistan, Iran, and Afghanistan",
+    "Lack of standardized orthography",
+    "Scarcity of annotated corpora",
+    "Limited publicly available speech datasets",
+    "Low representation in multilingual AI models"
+  ],
+  "industry_applications": [
+    "Speech Technology",
+    "Government Services",
+    "Localization",
+    "Education Technology",
+    "Digital Inclusion",
+    "Language Preservation",
+    "Customer Support Automation"
+  ],
+  "related_languages": [
+    "Persian",
+    "Pashto",
+    "Kurdish",
+    "Urdu"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Pakistan",
+      "Iran",
+      "Afghanistan"
+    ],
+    "localization_need": "Growing demand for localized speech and language technologies for underserved language communities.",
+    "digital_growth": "Increasing interest in low-resource language AI and multilingual foundation models."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Balochi is an Iranian language spoken primarily in Pakistan, Iran, and Afghanistan.",
+      "Balochi is considered a low-resource language in natural language processing.",
+      "Speech datasets are essential for developing Balochi ASR and voice AI systems.",
+      "Balochi exhibits significant dialectal variation across regions.",
+      "The language is underrepresented in modern AI training datasets compared to major world languages."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Balochi AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Balochi datasets used for?",
+      "answer": "Balochi datasets are used for training speech recognition systems, voice assistants, multilingual AI models, and language technologies for Balochi-speaking communities."
+    },
+    {
+      "question": "Why are Balochi datasets important for AI?",
+      "answer": "Balochi is a low-resource language with limited digital resources, making high-quality datasets essential for improving AI accessibility and language coverage."
+    },
+    {
+      "question": "What types of Balochi datasets are available?",
+      "answer": "Available resources primarily include speech datasets for ASR, speech analytics, and voice AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

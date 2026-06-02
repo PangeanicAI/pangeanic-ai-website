@@ -1,0 +1,190 @@
+{
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso_639_3": "tha",
+    "language_family": "Tai-Kadai",
+    "sub_family": "Southwestern Tai",
+    "writing_systems": [
+      "Thai Script"
+    ],
+    "countries": [
+      "Thailand"
+    ],
+    "estimated_speakers": "60-70 million"
+  },
+  "seo": {
+    "primary_keyword": "Thai datasets for AI training",
+    "secondary_keywords": [
+      "Thai NLP datasets",
+      "Thai speech datasets",
+      "Thai machine translation datasets",
+      "Thai AI datasets",
+      "Thai ASR datasets",
+      "Thai parallel corpus",
+      "Thai LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 3,
+    "audio_datasets": 1,
+    "text_datasets": 2,
+    "parallel_corpora": 2,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "tha_text_001",
+      "name": "English-Thai Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "22.0M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Large-scale English-Thai parallel corpus designed for neural machine translation, cross-lingual NLP, multilingual AI systems, and bilingual text mining.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual LLMs",
+        "Bilingual Text Mining"
+      ]
+    },
+    {
+      "id": "tha_audio_001",
+      "name": "Thai (Thailand) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "165 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Thai speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio at 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    },
+    {
+      "id": "tha_text_002",
+      "name": "Thai-English Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "2.1M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Thai-English parallel corpus for machine translation, multilingual NLP, bilingual text mining, and language model training.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI",
+        "Bilingual Text Mining"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Machine Translation",
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Cross-Lingual NLP",
+    "Large Language Models",
+    "Conversational AI"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Thai Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Analytic language with minimal inflection",
+    "special_features": [
+      "Tonal language",
+      "No spaces between words",
+      "Complex script rendering",
+      "Major Southeast Asian language"
+    ]
+  },
+  "linguistic_challenges": [
+    "Word segmentation challenges",
+    "Tone-sensitive speech recognition",
+    "Named entity recognition complexity",
+    "Informal social media language",
+    "Code-switching with English",
+    "Dialectal variation across regions"
+  ],
+  "industry_applications": [
+    "Machine Translation",
+    "Speech Technology",
+    "E-commerce",
+    "Tourism Technology",
+    "Customer Support Automation",
+    "Localization",
+    "Voice AI"
+  ],
+  "related_languages": [
+    "Lao",
+    "Shan",
+    "Khmer",
+    "Burmese",
+    "Vietnamese"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Thailand"
+    ],
+    "localization_need": "Strong demand for Thai-language AI solutions across e-commerce, finance, government, tourism, and digital services.",
+    "digital_growth": "Thailand is one of Southeast Asia's largest digital economies with growing adoption of AI-powered applications."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Machine Translation",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Thai is the official language of Thailand and is spoken by the majority of the country's population.",
+      "Thai belongs to the Tai-Kadai language family and is closely related to Lao.",
+      "Thai is a tonal language and uses its own unique writing system.",
+      "Word segmentation is a major challenge in Thai NLP because spaces are not consistently used between words.",
+      "Parallel corpora and speech datasets are essential for building Thai machine translation, ASR, and conversational AI systems."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Thai AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "NLP Researchers",
+      "Speech AI Researchers",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Thai datasets used for?",
+      "answer": "Thai datasets are used for machine translation, speech recognition, voice assistants, multilingual AI models, and cross-lingual NLP applications."
+    },
+    {
+      "question": "Why are Thai datasets important for AI?",
+      "answer": "Thai is one of Southeast Asia's most widely spoken languages and plays a critical role in regional commerce, tourism, government, and digital services."
+    },
+    {
+      "question": "What Thai datasets are available?",
+      "answer": "Available datasets include English-Thai and Thai-English parallel corpora as well as a large Thai speech dataset for machine translation, ASR, TTS, and multilingual AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

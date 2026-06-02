@@ -1,0 +1,300 @@
+{
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "Tiếng Việt",
+    "iso_639_3": "vie",
+    "language_family": "Austroasiatic",
+    "sub_family": "Vietic",
+    "writing_systems": [
+      "Latin Script (Quốc Ngữ)"
+    ],
+    "countries": [
+      "Vietnam"
+    ],
+    "estimated_speakers": "85-100 million"
+  },
+  "seo": {
+    "primary_keyword": "Vietnamese datasets for AI training",
+    "secondary_keywords": [
+      "Vietnamese NLP datasets",
+      "Vietnamese speech datasets",
+      "Vietnamese machine translation datasets",
+      "Vietnamese AI datasets",
+      "Vietnamese ASR datasets",
+      "Vietnamese parallel corpus",
+      "Vietnamese LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 9,
+    "audio_datasets": 2,
+    "text_datasets": 7,
+    "parallel_corpora": 6,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "vie_text_001",
+      "name": "English-Vietnamese Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "13.3M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Large-scale English-Vietnamese parallel corpus for neural machine translation, cross-lingual NLP, multilingual AI systems, and bilingual text mining.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual LLMs",
+        "Bilingual Text Mining"
+      ]
+    },
+    {
+      "id": "vie_audio_001",
+      "name": "Vietnamese (Vietnam) Call Center Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "Call Center",
+      "size": "167 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Vietnamese call center speech dataset with dual-speaker conversations, dual-channel audio, and 16+ kHz sampling rate.",
+      "use_cases": [
+        "Call Center AI",
+        "Speech Analytics",
+        "Automatic Speech Recognition",
+        "Customer Support Automation",
+        "Conversational AI"
+      ]
+    },
+    {
+      "id": "vie_audio_002",
+      "name": "Vietnamese (Vietnam) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "167 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Vietnamese speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio and 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    },
+    {
+      "id": "vie_text_002",
+      "name": "Vietnamese-English Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.8M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Vietnamese-English machine translation, multilingual NLP, and bilingual text mining.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "vie_text_003",
+      "name": "Vietnamese-French Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Vietnamese-French machine translation and multilingual language model development.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "vie_text_004",
+      "name": "Vietnamese-German Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Vietnamese-German machine translation and bilingual NLP applications.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "vie_text_005",
+      "name": "Vietnamese-Portuguese Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Vietnamese-Portuguese machine translation and multilingual AI development.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "vie_text_006",
+      "name": "Vietnamese-Russian Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Vietnamese-Russian machine translation and multilingual NLP research.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "vie_text_007",
+      "name": "Vietnamese-Spanish Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Vietnamese-Spanish machine translation and multilingual language technologies.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Machine Translation",
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Cross-Lingual NLP",
+    "Large Language Models",
+    "Conversational AI",
+    "Speech Analytics"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Latin Script (Quốc Ngữ)",
+    "script_direction": "Left-to-right",
+    "morphology": "Analytic language with minimal inflection",
+    "special_features": [
+      "Tonal language",
+      "Extensive use of diacritics",
+      "Large digital language presence",
+      "Major Southeast Asian language"
+    ]
+  },
+  "linguistic_challenges": [
+    "Tone-sensitive speech recognition",
+    "Diacritic normalization",
+    "Word segmentation challenges",
+    "Named entity recognition complexity",
+    "Code-switching with English",
+    "Dialect variation between Northern, Central, and Southern Vietnamese"
+  ],
+  "industry_applications": [
+    "Machine Translation",
+    "Speech Technology",
+    "Customer Support Automation",
+    "E-commerce",
+    "Financial Services",
+    "Localization",
+    "Voice AI"
+  ],
+  "related_languages": [
+    "Khmer",
+    "Thai",
+    "Lao",
+    "Chinese",
+    "Mon"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Vietnam"
+    ],
+    "localization_need": "Strong demand for Vietnamese-language AI solutions across e-commerce, fintech, education, government, and digital services.",
+    "digital_growth": "Vietnam is one of Southeast Asia's fastest-growing digital economies with increasing AI adoption."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Machine Translation",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Vietnamese is the official language of Vietnam and is spoken by more than 85 million native speakers.",
+      "Vietnamese uses the Latin-based Quốc Ngữ writing system.",
+      "Vietnamese is a tonal language with six tones in the standard northern dialect.",
+      "Parallel corpora are essential for training Vietnamese machine translation and multilingual AI systems.",
+      "Speech datasets support the development of Vietnamese ASR, TTS, conversational AI, and voice assistants."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Vietnamese AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "NLP Researchers",
+      "Speech AI Researchers",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Vietnamese datasets used for?",
+      "answer": "Vietnamese datasets are used for machine translation, speech recognition, voice assistants, multilingual AI models, conversational AI, and cross-lingual NLP applications."
+    },
+    {
+      "question": "Why are Vietnamese datasets important for AI?",
+      "answer": "Vietnamese is one of Southeast Asia's largest languages and plays a critical role in regional digital commerce, education, government, and AI adoption."
+    },
+    {
+      "question": "What Vietnamese datasets are available?",
+      "answer": "Available datasets include English-Vietnamese and Vietnamese-English parallel corpora, multilingual translation datasets, call center speech data, and general-domain speech datasets."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

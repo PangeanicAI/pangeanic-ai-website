@@ -1,0 +1,154 @@
+{
+  "language": {
+    "name": "Turkmen",
+    "native_name": "Türkmençe",
+    "iso_639_3": "tuk",
+    "language_family": "Turkic",
+    "sub_family": "Oghuz",
+    "writing_systems": [
+      "Latin Script"
+    ],
+    "countries": [
+      "Turkmenistan",
+      "Afghanistan",
+      "Iran",
+      "Uzbekistan"
+    ],
+    "estimated_speakers": "7-8 million"
+  },
+  "seo": {
+    "primary_keyword": "Turkmen datasets for AI training",
+    "secondary_keywords": [
+      "Turkmen NLP datasets",
+      "Turkmen speech datasets",
+      "Turkmen AI datasets",
+      "Turkmen ASR datasets",
+      "Turkmen speech corpus",
+      "Turkmen language resources",
+      "Turkmen LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 1,
+    "audio_datasets": 1,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "tuk_audio_001",
+      "name": "Turkmen (Turkmenistan) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "33 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Turkmen speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio at 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Conversational AI",
+    "Speech Analytics",
+    "Large Language Models",
+    "Language Preservation"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Latin Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Agglutinative language with extensive suffixation",
+    "special_features": [
+      "Member of the Oghuz branch of Turkic languages",
+      "Rich vowel harmony system",
+      "Closely related to Turkish and Azerbaijani",
+      "Low-resource language for AI"
+    ]
+  },
+  "linguistic_challenges": [
+    "Limited annotated NLP resources",
+    "Scarcity of high-quality speech datasets",
+    "Morphologically rich word forms",
+    "Named entity normalization challenges",
+    "Dialectal variation",
+    "Underrepresentation in multilingual foundation models"
+  ],
+  "industry_applications": [
+    "Speech Technology",
+    "Government Services",
+    "Education Technology",
+    "Localization",
+    "Digital Inclusion",
+    "Voice AI",
+    "Customer Support Automation"
+  ],
+  "related_languages": [
+    "Turkish",
+    "Azerbaijani",
+    "Kazakh",
+    "Uzbek",
+    "Kyrgyz"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Turkmenistan"
+    ],
+    "localization_need": "Growing demand for Turkmen-language AI solutions across public services, education, and digital transformation initiatives.",
+    "digital_growth": "Increasing adoption of localized digital services and multilingual AI technologies across Central Asia."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Turkmen is the official language of Turkmenistan.",
+      "Turkmen belongs to the Oghuz branch of the Turkic language family.",
+      "Turkmen is closely related to Turkish and Azerbaijani.",
+      "Turkmen is considered a low-resource language in many AI and NLP applications.",
+      "Speech datasets are essential for developing Turkmen ASR, TTS, and conversational AI systems."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Turkmen AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Turkmen datasets used for?",
+      "answer": "Turkmen datasets are used for speech recognition, text-to-speech, voice assistants, conversational AI, and multilingual language technologies."
+    },
+    {
+      "question": "Why are Turkmen datasets important for AI?",
+      "answer": "Turkmen is underrepresented in global AI training data, making high-quality datasets essential for building inclusive language technologies and expanding AI coverage in Central Asia."
+    },
+    {
+      "question": "What Turkmen datasets are available?",
+      "answer": "Available datasets include general-domain speech datasets for ASR, TTS, voice assistants, speech analytics, and conversational AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

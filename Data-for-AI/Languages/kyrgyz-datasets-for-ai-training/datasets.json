@@ -1,0 +1,173 @@
+{
+  "language": {
+    "name": "Kyrgyz",
+    "native_name": "Кыргызча",
+    "iso_639_3": "kir",
+    "language_family": "Turkic",
+    "sub_family": "Kipchak",
+    "writing_systems": [
+      "Cyrillic Script"
+    ],
+    "countries": [
+      "Kyrgyzstan",
+      "China",
+      "Tajikistan",
+      "Uzbekistan"
+    ],
+    "estimated_speakers": "5-6 million"
+  },
+  "seo": {
+    "primary_keyword": "Kyrgyz datasets for AI training",
+    "secondary_keywords": [
+      "Kyrgyz NLP datasets",
+      "Kyrgyz speech datasets",
+      "Kyrgyz machine translation datasets",
+      "Kyrgyz AI datasets",
+      "Kyrgyz ASR datasets",
+      "Kyrgyz parallel corpus",
+      "Kyrgyz LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 2,
+    "audio_datasets": 1,
+    "text_datasets": 1,
+    "parallel_corpora": 1,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "kir_text_001",
+      "name": "English-Kyrgyz Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "4.4M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Large-scale English-Kyrgyz parallel corpus designed for neural machine translation, cross-lingual NLP, multilingual AI systems, and bilingual text mining.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual LLMs",
+        "Bilingual Text Mining"
+      ]
+    },
+    {
+      "id": "kir_audio_001",
+      "name": "Kyrgyz (Kyrgyzstan) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "41 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Kyrgyz speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio and 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Machine Translation",
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Cross-Lingual NLP",
+    "Large Language Models",
+    "Conversational AI"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Cyrillic Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Agglutinative language with extensive suffixation",
+    "special_features": [
+      "Turkic language",
+      "Rich vowel harmony system",
+      "Extensive case marking",
+      "Low-resource language for AI"
+    ]
+  },
+  "linguistic_challenges": [
+    "Limited annotated corpora",
+    "Scarcity of high-quality speech resources",
+    "Morphologically rich word forms",
+    "Underrepresentation in multilingual foundation models",
+    "Named entity normalization challenges"
+  ],
+  "industry_applications": [
+    "Machine Translation",
+    "Speech Technology",
+    "Government Services",
+    "Education Technology",
+    "Localization",
+    "Digital Inclusion",
+    "Voice AI"
+  ],
+  "related_languages": [
+    "Kazakh",
+    "Uzbek",
+    "Turkmen",
+    "Turkish",
+    "Tajik"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Kyrgyzstan"
+    ],
+    "localization_need": "Growing demand for Kyrgyz-language AI solutions in education, government, and digital services.",
+    "digital_growth": "Increasing adoption of multilingual technologies and AI-powered services across Central Asia."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Machine Translation",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Kyrgyz is the official state language of Kyrgyzstan.",
+      "Kyrgyz belongs to the Turkic language family and is closely related to Kazakh.",
+      "Kyrgyz is primarily written using the Cyrillic alphabet.",
+      "Parallel corpora are essential for training Kyrgyz machine translation and multilingual AI systems.",
+      "Speech datasets support the development of Kyrgyz ASR, TTS, and voice-enabled AI applications."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Kyrgyz AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "NLP Researchers",
+      "Speech AI Researchers",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Kyrgyz datasets used for?",
+      "answer": "Kyrgyz datasets are used for machine translation, speech recognition, voice assistants, multilingual AI models, and cross-lingual NLP applications."
+    },
+    {
+      "question": "Why are Kyrgyz datasets important for AI?",
+      "answer": "Kyrgyz is a low-resource language with limited digital resources, making high-quality datasets essential for expanding AI coverage across Central Asia."
+    },
+    {
+      "question": "What Kyrgyz datasets are available?",
+      "answer": "Available datasets include a large English-Kyrgyz parallel corpus and a Kyrgyz speech dataset for ASR, TTS, machine translation, and multilingual AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

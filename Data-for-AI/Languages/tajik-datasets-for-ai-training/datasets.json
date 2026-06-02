@@ -1,0 +1,154 @@
+{
+  "language": {
+    "name": "Tajik",
+    "native_name": "Тоҷикӣ",
+    "iso_639_3": "tgk",
+    "language_family": "Indo-European",
+    "sub_family": "Western Iranian",
+    "writing_systems": [
+      "Cyrillic Script"
+    ],
+    "countries": [
+      "Tajikistan",
+      "Uzbekistan",
+      "Afghanistan",
+      "China"
+    ],
+    "estimated_speakers": "8-10 million"
+  },
+  "seo": {
+    "primary_keyword": "Tajik datasets for AI training",
+    "secondary_keywords": [
+      "Tajik NLP datasets",
+      "Tajik speech datasets",
+      "Tajik AI datasets",
+      "Tajik ASR datasets",
+      "Tajik speech corpus",
+      "Tajik language resources",
+      "Tajik LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 1,
+    "audio_datasets": 1,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "tgk_audio_001",
+      "name": "Tajik (Tajikistan) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "39 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Tajik speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio at 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Conversational AI",
+    "Speech Analytics",
+    "Large Language Models",
+    "Language Preservation"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Cyrillic Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Iranian language with moderate inflection and Persian-derived grammar",
+    "special_features": [
+      "Persian variety written in Cyrillic",
+      "Strong lexical similarity with Dari and Persian",
+      "Official language of Tajikistan",
+      "Low-resource language for AI"
+    ]
+  },
+  "linguistic_challenges": [
+    "Limited annotated NLP resources",
+    "Script differences between Tajik and Persian",
+    "Scarcity of speech datasets",
+    "Named entity normalization challenges",
+    "Limited representation in multilingual foundation models",
+    "Cross-border dialect variation"
+  ],
+  "industry_applications": [
+    "Speech Technology",
+    "Government Services",
+    "Education Technology",
+    "Localization",
+    "Digital Inclusion",
+    "Voice AI",
+    "Customer Support Automation"
+  ],
+  "related_languages": [
+    "Persian",
+    "Dari",
+    "Pashto",
+    "Uzbek",
+    "Kyrgyz"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Tajikistan"
+    ],
+    "localization_need": "Growing demand for Tajik-language AI solutions across government, education, and digital public services.",
+    "digital_growth": "Increasing adoption of localized digital technologies and multilingual AI applications across Central Asia."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Tajik is the official language of Tajikistan.",
+      "Tajik belongs to the Western Iranian branch of the Indo-European language family.",
+      "Tajik is closely related to Persian and Dari but is primarily written using the Cyrillic alphabet.",
+      "Tajik is considered a low-resource language in many AI and NLP applications.",
+      "Speech datasets are essential for developing Tajik ASR, TTS, and conversational AI systems."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Tajik AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Tajik datasets used for?",
+      "answer": "Tajik datasets are used for speech recognition, text-to-speech, voice assistants, conversational AI, and multilingual language technologies."
+    },
+    {
+      "question": "Why are Tajik datasets important for AI?",
+      "answer": "Tajik is underrepresented in global AI training data, making high-quality datasets essential for building inclusive language technologies."
+    },
+    {
+      "question": "What Tajik datasets are available?",
+      "answer": "Available datasets include general-domain speech datasets for ASR, TTS, voice assistants, speech analytics, and conversational AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

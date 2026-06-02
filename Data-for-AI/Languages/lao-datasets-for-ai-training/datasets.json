@@ -1,0 +1,151 @@
+{
+  "language": {
+    "name": "Lao",
+    "native_name": "ພາສາລາວ",
+    "iso_639_3": "lao",
+    "language_family": "Tai-Kadai",
+    "sub_family": "Southwestern Tai",
+    "writing_systems": [
+      "Lao Script"
+    ],
+    "countries": [
+      "Laos"
+    ],
+    "estimated_speakers": "25-30 million"
+  },
+  "seo": {
+    "primary_keyword": "Lao datasets for AI training",
+    "secondary_keywords": [
+      "Lao NLP datasets",
+      "Lao speech datasets",
+      "Lao AI datasets",
+      "Lao ASR datasets",
+      "Lao speech corpus",
+      "Lao language resources",
+      "Lao LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 1,
+    "audio_datasets": 1,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "lao_audio_001",
+      "name": "Lao (Laos) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "11 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Lao speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio at 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Conversational AI",
+    "Speech Analytics",
+    "Large Language Models",
+    "Language Preservation"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Lao Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Analytic language with limited inflection",
+    "special_features": [
+      "Tonal language",
+      "No spaces between words",
+      "Abugida-derived writing system",
+      "Low-resource language"
+    ]
+  },
+  "linguistic_challenges": [
+    "Word segmentation challenges",
+    "Limited digital language resources",
+    "Scarcity of annotated corpora",
+    "Limited speech datasets",
+    "Underrepresentation in multilingual AI models",
+    "Named entity recognition challenges"
+  ],
+  "industry_applications": [
+    "Speech Technology",
+    "Government Services",
+    "Education Technology",
+    "Localization",
+    "Digital Inclusion",
+    "Voice AI",
+    "Customer Support Automation"
+  ],
+  "related_languages": [
+    "Thai",
+    "Khmer",
+    "Burmese",
+    "Vietnamese",
+    "Shan"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Laos"
+    ],
+    "localization_need": "Growing demand for Lao-language AI solutions in government, education, and digital transformation initiatives.",
+    "digital_growth": "Increasing internet adoption and demand for localized digital services in Laos."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Lao is the official language of Laos.",
+      "Lao belongs to the Tai-Kadai language family and is closely related to Thai.",
+      "Lao uses its own script derived from ancient Brahmic writing systems.",
+      "Word segmentation is a major challenge in Lao NLP because spaces are not consistently used between words.",
+      "Speech datasets are essential for developing Lao ASR, TTS, and conversational AI systems."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Lao AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Lao datasets used for?",
+      "answer": "Lao datasets are used for speech recognition, text-to-speech, voice assistants, conversational AI, and multilingual language technologies."
+    },
+    {
+      "question": "Why are Lao datasets important for AI?",
+      "answer": "Lao is a low-resource language with limited digital resources, making high-quality datasets essential for building accurate language technologies."
+    },
+    {
+      "question": "What Lao datasets are available?",
+      "answer": "Available datasets include general-domain speech datasets for ASR, TTS, voice assistants, and speech AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

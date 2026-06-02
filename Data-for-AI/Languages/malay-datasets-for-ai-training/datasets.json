@@ -1,0 +1,178 @@
+{
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso_639_3": "msa",
+    "language_family": "Austronesian",
+    "sub_family": "Malayo-Polynesian",
+    "writing_systems": [
+      "Latin Script",
+      "Jawi Script"
+    ],
+    "countries": [
+      "Malaysia",
+      "Brunei",
+      "Singapore",
+      "Indonesia",
+      "Thailand"
+    ],
+    "estimated_speakers": "250+ million"
+  },
+  "seo": {
+    "primary_keyword": "Malay datasets for AI training",
+    "secondary_keywords": [
+      "Bahasa Melayu datasets",
+      "Malay NLP datasets",
+      "Malay speech datasets",
+      "Malay machine translation datasets",
+      "Malay AI datasets",
+      "Malay ASR datasets",
+      "Malay LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 2,
+    "audio_datasets": 1,
+    "text_datasets": 1,
+    "parallel_corpora": 1,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "msa_text_001",
+      "name": "English-Malay Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "19.2M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Large-scale English-Malay parallel corpus for neural machine translation, cross-lingual NLP, multilingual AI systems, and bilingual text mining.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual LLMs",
+        "Bilingual Text Mining"
+      ]
+    },
+    {
+      "id": "msa_audio_001",
+      "name": "Malay (Malaysia) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "115 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Malay speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio and 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Machine Translation",
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Cross-Lingual NLP",
+    "Large Language Models",
+    "Conversational AI"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Latin Script and Jawi Script",
+    "script_direction": "Left-to-right (Latin), Right-to-left (Jawi)",
+    "morphology": "Agglutinative language with productive affixation",
+    "special_features": [
+      "Official language of Malaysia and Brunei",
+      "Mutually intelligible with Indonesian",
+      "Uses both Latin and Jawi scripts",
+      "Major Southeast Asian language"
+    ]
+  },
+  "linguistic_challenges": [
+    "Code-switching with English",
+    "Regional lexical variation",
+    "Jawi and Latin script normalization",
+    "Named entity disambiguation",
+    "Informal social media language",
+    "Dialectal variation across regions"
+  ],
+  "industry_applications": [
+    "Machine Translation",
+    "Speech Technology",
+    "E-commerce",
+    "Government Services",
+    "Customer Support Automation",
+    "Localization",
+    "Voice AI"
+  ],
+  "related_languages": [
+    "Indonesian",
+    "Filipino",
+    "Javanese",
+    "Sundanese",
+    "Brunei Malay"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Malaysia",
+      "Brunei",
+      "Singapore"
+    ],
+    "localization_need": "Strong demand for Malay-language AI solutions across Southeast Asia's digital economy.",
+    "digital_growth": "Rapid growth in e-commerce, fintech, AI adoption, and multilingual digital services."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Machine Translation",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Malay is the national language of Malaysia and one of the official languages of Brunei and Singapore.",
+      "Malay belongs to the Austronesian language family and is closely related to Indonesian.",
+      "Malay is spoken by more than 250 million people across Southeast Asia when including related varieties.",
+      "Parallel corpora are essential for training Malay machine translation and multilingual AI systems.",
+      "Speech datasets support the development of Malay ASR, TTS, and conversational AI technologies."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Malay AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "NLP Researchers",
+      "Speech AI Researchers",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Malay datasets used for?",
+      "answer": "Malay datasets are used for machine translation, speech recognition, voice assistants, multilingual AI models, and cross-lingual NLP applications."
+    },
+    {
+      "question": "Why are Malay datasets important for AI?",
+      "answer": "Malay is one of Southeast Asia's most important languages and is widely used in business, government, education, and digital services."
+    },
+    {
+      "question": "What Malay datasets are available?",
+      "answer": "Available datasets include an English-Malay parallel corpus and a Malay speech dataset for machine translation, ASR, TTS, and multilingual AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

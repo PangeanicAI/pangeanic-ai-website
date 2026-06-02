@@ -1,0 +1,151 @@
+{
+  "language": {
+    "name": "Khmer",
+    "native_name": "ភាសាខ្មែរ",
+    "iso_639_3": "khm",
+    "language_family": "Austroasiatic",
+    "sub_family": "Khmeric",
+    "writing_systems": [
+      "Khmer Script"
+    ],
+    "countries": [
+      "Cambodia"
+    ],
+    "estimated_speakers": "16-18 million"
+  },
+  "seo": {
+    "primary_keyword": "Khmer datasets for AI training",
+    "secondary_keywords": [
+      "Khmer NLP datasets",
+      "Cambodian language datasets",
+      "Khmer speech datasets",
+      "Khmer AI datasets",
+      "Khmer ASR datasets",
+      "Khmer speech corpus",
+      "Khmer LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 1,
+    "audio_datasets": 1,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "khm_audio_001",
+      "name": "Khmer (Cambodia) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "61 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Khmer speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio at 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Speech Analytics",
+    "Conversational AI",
+    "Large Language Models",
+    "Language Preservation"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Khmer Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Analytic language with minimal inflection",
+    "special_features": [
+      "Abugida writing system",
+      "No spaces between words",
+      "Complex script rendering",
+      "Low-resource language"
+    ]
+  },
+  "linguistic_challenges": [
+    "Word segmentation challenges due to lack of whitespace",
+    "Complex Khmer script processing",
+    "Limited annotated corpora",
+    "Scarcity of speech and NLP resources",
+    "Named entity recognition challenges",
+    "Underrepresentation in multilingual AI models"
+  ],
+  "industry_applications": [
+    "Speech Technology",
+    "Government Services",
+    "Education Technology",
+    "Localization",
+    "Digital Inclusion",
+    "Customer Support Automation",
+    "Voice AI"
+  ],
+  "related_languages": [
+    "Mon",
+    "Vietnamese",
+    "Thai",
+    "Lao",
+    "Burmese"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Cambodia"
+    ],
+    "localization_need": "Growing demand for Khmer-language AI solutions in government, education, and digital services.",
+    "digital_growth": "Increasing adoption of mobile internet, digital services, and AI-powered applications in Cambodia."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Khmer is the official language of Cambodia.",
+      "Khmer belongs to the Austroasiatic language family and is one of Southeast Asia's oldest written languages.",
+      "Khmer uses its own unique script derived from the Brahmic writing tradition.",
+      "Word segmentation is a major challenge in Khmer NLP because spaces are not consistently used between words.",
+      "Speech datasets are essential for developing Khmer ASR, TTS, and conversational AI systems."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Khmer AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Khmer datasets used for?",
+      "answer": "Khmer datasets are used for speech recognition, text-to-speech systems, voice assistants, conversational AI, and multilingual language technologies."
+    },
+    {
+      "question": "Why are Khmer datasets important for AI?",
+      "answer": "Khmer is a relatively low-resource language, making high-quality datasets essential for improving AI accessibility and language technology coverage."
+    },
+    {
+      "question": "What Khmer datasets are available?",
+      "answer": "Available datasets include general-domain speech datasets for ASR, TTS, voice assistants, and speech AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

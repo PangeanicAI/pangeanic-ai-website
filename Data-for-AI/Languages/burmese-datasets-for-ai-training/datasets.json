@@ -1,0 +1,170 @@
+{
+  "language": {
+    "name": "Burmese",
+    "native_name": "မြန်မာဘာသာ",
+    "iso_639_3": "mya",
+    "language_family": "Sino-Tibetan",
+    "sub_family": "Lolo-Burmese",
+    "writing_systems": [
+      "Myanmar Script"
+    ],
+    "countries": [
+      "Myanmar"
+    ],
+    "estimated_speakers": "33-40 million"
+  },
+  "seo": {
+    "primary_keyword": "Burmese datasets for AI training",
+    "secondary_keywords": [
+      "Myanmar language datasets",
+      "Burmese NLP datasets",
+      "Burmese speech datasets",
+      "Burmese AI datasets",
+      "Burmese ASR datasets",
+      "Burmese machine learning datasets",
+      "Burmese LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 2,
+    "audio_datasets": 2,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "mya_audio_001",
+      "name": "Burmese (Myanmar) Call Center Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "Call Center",
+      "size": "81 audio hours",
+      "formats": [
+        "WAV"
+      ],
+      "description": "Burmese speech dataset with dual speakers, mono-channel recordings, and a sampling rate of 16 kHz or higher.",
+      "use_cases": [
+        "Call Center AI",
+        "Automatic Speech Recognition",
+        "Speech Analytics",
+        "Customer Support Automation",
+        "Conversational AI"
+      ]
+    },
+    {
+      "id": "mya_audio_002",
+      "name": "Burmese (Myanmar) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "122 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Burmese speech dataset containing single-speaker and dual-speaker recordings with mono and dual-channel audio and a sampling rate of 16 kHz or higher.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Multilingual AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Call Center AI",
+    "Speech Analytics",
+    "Conversational AI",
+    "Large Language Models"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Myanmar Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Analytic language",
+    "special_features": [
+      "Tonal language",
+      "Complex script rendering",
+      "Limited whitespace between words",
+      "Low-resource language"
+    ]
+  },
+  "linguistic_challenges": [
+    "Word segmentation challenges",
+    "Complex script processing",
+    "Limited annotated corpora",
+    "Scarcity of high-quality NLP resources",
+    "Dialectal variation",
+    "Underrepresentation in multilingual AI models"
+  ],
+  "industry_applications": [
+    "Customer Support Automation",
+    "Speech Technology",
+    "Localization",
+    "Government Services",
+    "Education Technology",
+    "Telecommunications",
+    "Voice AI"
+  ],
+  "related_languages": [
+    "Thai",
+    "Lao",
+    "Shan",
+    "Chinese",
+    "Vietnamese"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Myanmar"
+    ],
+    "localization_need": "Strong demand for Burmese-language speech and conversational AI solutions.",
+    "digital_growth": "Growing adoption of digital services and AI applications in Myanmar."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Burmese is the official language of Myanmar.",
+      "Burmese uses the Myanmar script and is a member of the Sino-Tibetan language family.",
+      "Burmese is considered a low-resource language for many NLP tasks.",
+      "Speech datasets are critical for developing Burmese ASR, TTS, and conversational AI systems.",
+      "Word segmentation is a key challenge in Burmese natural language processing."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Burmese AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Burmese datasets used for?",
+      "answer": "Burmese datasets are used to train speech recognition systems, voice assistants, conversational AI platforms, and multilingual AI models."
+    },
+    {
+      "question": "Why are Burmese datasets important for AI?",
+      "answer": "Burmese is a relatively low-resource language, making high-quality datasets essential for accurate speech and language technologies."
+    },
+    {
+      "question": "What Burmese datasets are available?",
+      "answer": "Available datasets include general-domain speech data and call center speech datasets for ASR, speech analytics, and conversational AI applications."
+    }
+  ],
+  "last_updated": "2026-06-02"
+}

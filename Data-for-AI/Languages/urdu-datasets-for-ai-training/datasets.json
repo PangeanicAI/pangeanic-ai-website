@@ -1,0 +1,153 @@
+{
+  "language": {
+    "name": "Urdu",
+    "native_name": "اردو",
+    "iso_639_3": "urd",
+    "language_family": "Indo-European",
+    "sub_family": "Indo-Aryan",
+    "writing_systems": [
+      "Perso-Arabic Script"
+    ],
+    "countries": [
+      "Pakistan",
+      "India"
+    ],
+    "estimated_speakers": "170-230 million"
+  },
+  "seo": {
+    "primary_keyword": "Urdu datasets for AI training",
+    "secondary_keywords": [
+      "Urdu NLP datasets",
+      "Urdu speech datasets",
+      "Urdu AI datasets",
+      "Urdu ASR datasets",
+      "Urdu speech corpus",
+      "Urdu language resources",
+      "Urdu LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 1,
+    "audio_datasets": 1,
+    "text_datasets": 0,
+    "parallel_corpora": 0,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "urd_audio_001",
+      "name": "Urdu (Pakistan) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "190 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Urdu speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio at 16+ kHz sampling rate.",
+      "use_cases": [
+        "Automatic Speech Recognition",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Voice Assistants",
+    "Conversational AI",
+    "Speech Analytics",
+    "Large Language Models",
+    "Language Preservation"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Perso-Arabic Script",
+    "script_direction": "Right-to-left",
+    "morphology": "Indo-Aryan language with moderate inflection and extensive borrowing from Persian and Arabic",
+    "special_features": [
+      "Mutually intelligible with Hindi in spoken form",
+      "Perso-Arabic Nastaliq script",
+      "Rich literary tradition",
+      "Widely used across South Asia"
+    ]
+  },
+  "linguistic_challenges": [
+    "Complex Nastaliq script rendering",
+    "Code-switching with English",
+    "Named entity normalization",
+    "Dialectal variation across regions",
+    "Limited large-scale annotated speech resources",
+    "Underrepresentation in multilingual foundation models"
+  ],
+  "industry_applications": [
+    "Speech Technology",
+    "Customer Support Automation",
+    "Education Technology",
+    "Media Technology",
+    "Localization",
+    "Voice AI",
+    "Government Services"
+  ],
+  "related_languages": [
+    "Hindi",
+    "Punjabi",
+    "Pashto",
+    "Persian",
+    "Kashmiri"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Pakistan",
+      "India"
+    ],
+    "localization_need": "Strong demand for Urdu-language AI solutions across education, government, media, telecommunications, and digital services.",
+    "digital_growth": "Rapid growth of voice AI, digital content, and multilingual technologies across Urdu-speaking markets."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Urdu is the national language of Pakistan and one of the officially recognized languages of India.",
+      "Urdu is written using the Perso-Arabic Nastaliq script.",
+      "Urdu and Hindi share a high degree of spoken mutual intelligibility.",
+      "Urdu is one of the most widely spoken languages in South Asia.",
+      "Speech datasets are essential for developing Urdu ASR, TTS, and conversational AI systems."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Urdu AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "Speech AI Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Urdu datasets used for?",
+      "answer": "Urdu datasets are used for speech recognition, text-to-speech, voice assistants, conversational AI, multilingual language technologies, and large language model training."
+    },
+    {
+      "question": "Why are Urdu datasets important for AI?",
+      "answer": "Urdu is spoken by hundreds of millions of people across South Asia, making high-quality datasets essential for localized AI systems and digital accessibility."
+    },
+    {
+      "question": "What Urdu datasets are available?",
+      "answer": "Available datasets include general-domain speech datasets for ASR, TTS, voice assistants, speech analytics, and conversational AI applications."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}

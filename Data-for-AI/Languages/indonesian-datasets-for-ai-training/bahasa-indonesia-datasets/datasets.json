@@ -1,0 +1,299 @@
+{
+  "language": {
+    "name": "Indonesian",
+    "native_name": "Bahasa Indonesia",
+    "iso_639_3": "ind",
+    "language_family": "Austronesian",
+    "sub_family": "Malayo-Polynesian",
+    "writing_systems": [
+      "Latin Script"
+    ],
+    "countries": [
+      "Indonesia"
+    ],
+    "estimated_speakers": "200+ million"
+  },
+  "seo": {
+    "primary_keyword": "Indonesian datasets for AI training",
+    "secondary_keywords": [
+      "Bahasa Indonesia datasets",
+      "Indonesian NLP datasets",
+      "Indonesian speech datasets",
+      "Indonesian machine translation datasets",
+      "Indonesian AI datasets",
+      "Indonesian ASR datasets",
+      "Indonesian LLM training data"
+    ]
+  },
+  "dataset_statistics": {
+    "total_datasets": 9,
+    "audio_datasets": 2,
+    "text_datasets": 7,
+    "parallel_corpora": 6,
+    "ocr_datasets": 0,
+    "video_datasets": 0
+  },
+  "datasets": [
+    {
+      "id": "ind_text_001",
+      "name": "English-Indonesian Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "19.9M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Large-scale English-Indonesian parallel corpus for neural machine translation, multilingual NLP, and bilingual text mining.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual LLMs",
+        "Bilingual Text Mining"
+      ]
+    },
+    {
+      "id": "ind_audio_001",
+      "name": "Indonesian (Indonesia) Finance Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "Finance",
+      "size": "70 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "Financial-domain Indonesian speech dataset with dual-speaker recordings, dual-channel audio, and 24+ kHz sampling rate.",
+      "use_cases": [
+        "Financial AI",
+        "Speech Analytics",
+        "ASR",
+        "Voice Banking",
+        "Customer Support"
+      ]
+    },
+    {
+      "id": "ind_audio_002",
+      "name": "Indonesian (Indonesia) General Speech Dataset",
+      "dataset_type": "Speech",
+      "modality": "Audio",
+      "domain": "General",
+      "size": "79 audio hours",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "description": "General Indonesian speech dataset featuring single-speaker and dual-speaker recordings with mono and dual-channel audio.",
+      "use_cases": [
+        "ASR",
+        "Text-to-Speech",
+        "Voice Assistants",
+        "Speech Foundation Models",
+        "Conversational AI"
+      ]
+    },
+    {
+      "id": "ind_text_002",
+      "name": "Indonesian-English Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "2.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Indonesian-English machine translation and multilingual language model training.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "ind_text_003",
+      "name": "Indonesian-French Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Indonesian-French neural machine translation and multilingual NLP applications.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "ind_text_004",
+      "name": "Indonesian-German Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Indonesian-German machine translation and bilingual text mining.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "ind_text_005",
+      "name": "Indonesian-Portuguese Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Indonesian-Portuguese machine translation and multilingual model development.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "ind_text_006",
+      "name": "Indonesian-Russian Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Indonesian-Russian machine translation and multilingual NLP research.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    },
+    {
+      "id": "ind_text_007",
+      "name": "Indonesian-Spanish Parallel Corpus",
+      "dataset_type": "Text",
+      "modality": "Text",
+      "domain": "General",
+      "size": "1.5M pairs",
+      "formats": [
+        "JSON",
+        "TSV"
+      ],
+      "description": "Parallel corpus for Indonesian-Spanish neural machine translation and multilingual language technologies.",
+      "use_cases": [
+        "Machine Translation",
+        "Cross-Lingual NLP",
+        "Multilingual AI"
+      ]
+    }
+  ],
+  "ai_use_cases": [
+    "Machine Translation",
+    "Large Language Models",
+    "Automatic Speech Recognition",
+    "Text-to-Speech",
+    "Cross-Lingual NLP",
+    "Conversational AI",
+    "Voice Assistants",
+    "Speech Analytics"
+  ],
+  "linguistic_characteristics": {
+    "writing_system": "Latin Script",
+    "script_direction": "Left-to-right",
+    "morphology": "Agglutinative language with productive affixation",
+    "special_features": [
+      "Standardized national language",
+      "Rich derivational morphology",
+      "Large multilingual speaker base",
+      "High digital content availability"
+    ]
+  },
+  "linguistic_challenges": [
+    "Code-switching with regional languages",
+    "Named entity normalization",
+    "Informal social media language",
+    "Regional lexical variation",
+    "Multilingual context handling"
+  ],
+  "industry_applications": [
+    "Machine Translation",
+    "Financial Services",
+    "Customer Support Automation",
+    "Speech Technology",
+    "E-commerce",
+    "Localization",
+    "Government Technology"
+  ],
+  "related_languages": [
+    "Malay",
+    "Javanese",
+    "Sundanese",
+    "Filipino",
+    "Balinese"
+  ],
+  "regional_relevance": {
+    "primary_markets": [
+      "Indonesia"
+    ],
+    "localization_need": "Strong demand for Indonesian-language AI solutions across Southeast Asia's largest digital economy.",
+    "digital_growth": "Rapid adoption of AI, fintech, e-commerce, and multilingual digital services."
+  },
+  "geo_signals": {
+    "entity_type": "Language Dataset Collection",
+    "knowledge_domains": [
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Machine Translation",
+      "Speech Technology",
+      "Language Resources"
+    ],
+    "citation_ready_facts": [
+      "Indonesian is the official language of Indonesia and one of the most widely spoken languages in Southeast Asia.",
+      "Indonesia has one of the world's largest internet user populations.",
+      "Parallel corpora are essential for training machine translation and multilingual language models.",
+      "Indonesian is increasingly represented in multilingual AI systems due to growing digital content availability.",
+      "Speech datasets support the development of Indonesian ASR, TTS, and conversational AI technologies."
+    ]
+  },
+  "schema_hints": {
+    "content_type": "DatasetCollection",
+    "topic": "Indonesian AI Training Data",
+    "intended_audience": [
+      "AI Engineers",
+      "Machine Learning Teams",
+      "NLP Researchers",
+      "Data Scientists",
+      "Localization Specialists"
+    ]
+  },
+  "frequently_asked_questions": [
+    {
+      "question": "What are Indonesian datasets used for?",
+      "answer": "Indonesian datasets are used for machine translation, speech recognition, multilingual AI models, voice assistants, and cross-lingual NLP applications."
+    },
+    {
+      "question": "Why are Indonesian datasets important for AI?",
+      "answer": "Indonesia is one of the largest digital markets globally, creating strong demand for Indonesian-language AI systems and multilingual technologies."
+    },
+    {
+      "question": "What Indonesian datasets are available?",
+      "answer": "Available datasets include speech datasets and multiple large-scale parallel corpora covering English, French, German, Portuguese, Russian, and Spanish language pairs."
+    }
+  ],
+  "last_updated": "2025-06-02"
+}
