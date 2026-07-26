@@ -1,0 +1,5 @@
+# pip install -r agent/requirements.txt
+beautifulsoup4
+pyyaml
+# Ademas requiere el binario 'pandoc' instalado en el sistema (usado por
+# html_to_content_migrator.py, no es un paquete de pip).

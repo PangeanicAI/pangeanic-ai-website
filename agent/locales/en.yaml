@@ -1,0 +1,26 @@
+# Perfil de idioma raíz (EN, sin prefijo de ruta). Ver SPEC.md sección 2 y 4.
+language: en
+inLanguage: en
+cms_locale: en-US
+editorial_variant: International English
+og_locale: en_US
+
+commercial_scope:
+  primary: Global
+  secondary: []
+
+slug_policy: localized
+alphabet: latin
+
+regulatory_scope: {}   # EN es global/no-jurisdiccional; regulatory_verifier.py (2ª iteración) decide si aplica un scope por país
+
+terminology:
+  training_data: "training data"
+  local_quality_collapse: "Local Quality Collapse"
+  behavioural_benchmarking: "behavioral benchmarking"
+
+style:
+  base: en-US
+  english_c_level_titles: true
+
+native_review_required: false

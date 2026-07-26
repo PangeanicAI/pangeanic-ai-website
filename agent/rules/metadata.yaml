@@ -1,0 +1,18 @@
+# Reglas de metadata para PublishedPageAuditor (SPEC.md 5.4).
+expected_hreflang_count: 9   # 9 locales (en, ja, es, fr, de, it, ko, zh-hans, pt-br)
+
+# Patrones de bug conocidos (SPEC.md 5.4, literal).
+bug_patterns:
+  uuid_visible: '\b[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}\b'
+  broken_link: 'javascript:void\(0\)'
+
+# Umbral para la heuristica de "footer en idioma distinto": porcentaje minimo
+# de caracteres del alfabeto esperado del locale. Si el alfabeto esperado es
+# "non-latin" (ja/ko/zh-hans) y el footer aparece mayoritariamente en
+# caracteres latinos (o viceversa), se marca language_mismatch_detected.
+footer_alphabet_min_ratio: 0.5
+
+# Tracking code de HubSpot (ver SPEC.md, seccion previa a CI/CD).
+hubspot_tracking_patterns:
+  - 'js.hs-scripts.com'
+  - 'js.hs-analytics.net'

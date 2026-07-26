@@ -1,0 +1,35 @@
+language: ko
+inLanguage: ko
+cms_locale: ko-KR
+editorial_variant: Standard Korean
+og_locale: ko_KR
+
+commercial_scope:
+  primary: South Korea
+  secondary: []
+
+# Evidencia real (fixture ko): el slug publicado es
+# "multilingual-ai-training-data-provider-criteria" — inglés, no coreano
+# transliterado ni romanizado. Decisión de transliteración ya tomada: usar EN.
+slug_policy: transliterated_to_english
+alphabet: non-latin
+
+regulatory_scope:
+  South Korea:
+    laws: [PIPA]
+    authority: PIPC
+    ai_framework:
+      name: "AI Framework Act (AI 기본법)"
+      status: "vigente"
+      last_verified: "2026-07-26"
+
+terminology:
+  training_data: "AI 학습 데이터"
+  local_quality_collapse: "국지적 품질 붕괴"
+  behavioural_benchmarking: "행동 기반 벤치마킹"
+
+style:
+  base: ko-KR
+  english_c_level_titles: false   # cargos localizados en el fixture ko (최고기술책임자(CTO) etc.)
+
+native_review_required: true

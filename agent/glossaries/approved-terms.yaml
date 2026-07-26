@@ -1,0 +1,48 @@
+# Glosario maestro de términos aprobados, consolidado desde los 9 fixtures reales
+# (JSON-LD DefinedTerm "about" + Organization.knowsAbout, más las reglas de estilo
+# fijadas manualmente hoy, p.ej. pt-BR "score"). terminology_controller.py lo usa
+# junto con agent/locales/{locale}.yaml para clasificar coincidencias residuales.
+#
+# Formato: concept -> {locale: {term, forbidden: [lista opcional de términos que
+# NO deben aparecer sueltos en este idioma], notes}}
+
+training_data:
+  en: {term: "training data"}
+  es: {term: "datos de entrenamiento de IA"}
+  fr: {term: "données d'entraînement IA"}
+  de: {term: "KI-Trainingsdaten"}
+  it: {term: "dati di addestramento IA"}
+  ja: {term: "AI学習データ"}
+  ko: {term: "AI 학습 데이터"}
+  zh-hans: {term: "AI训练数据"}
+  pt-br: {term: "dados de treinamento"}
+
+local_quality_collapse:
+  en: {term: "Local Quality Collapse"}
+  es: {term: "colapso local de calidad"}
+  fr: {term: "effondrement local de la qualité"}
+  de: {term: "lokaler Qualitätseinbruch"}
+  it: {term: "crollo locale della qualità"}
+  ja: {term: "ローカル品質崩壊"}
+  ko: {term: "국지적 품질 붕괴"}
+  zh-hans: {term: "局部质量崩塌"}
+  pt-br: {term: "colapso local da qualidade"}
+
+behavioural_benchmarking:
+  en: {term: "behavioral benchmarking"}
+  es: {term: "benchmarking de comportamiento"}
+  fr: {term: "benchmarking comportemental"}
+  de: {term: "verhaltensbezogenes Benchmarking"}
+  it: {term: "benchmarking comportamentale"}
+  ja: {term: "振る舞いベンチマーキング"}
+  ko: {term: "행동 기반 벤치마킹"}
+  zh-hans: {term: "行为基准测试"}
+  pt-br: {term: "benchmarking comportamental"}
+
+score:
+  # Regla asimétrica real: en pt-BR "score" suelto está prohibido (debe ser
+  # "pontuação"); en fr y de "score"/"Score" es préstamo aceptado y aparece
+  # tal cual en los fixtures ya aprobados — NO debe marcarse como residual ahí.
+  pt-br: {term: "pontuação", forbidden: ["score"]}
+  fr: {term: "score", forbidden: []}
+  de: {term: "Score", forbidden: []}

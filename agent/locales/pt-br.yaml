@@ -1,0 +1,51 @@
+# agent/locales/pt-br.yaml — literal según SPEC.md sección 4, ya acordado.
+language: pt-BR
+inLanguage: pt-BR          # nota: distinto del hreflang/slug policy — decisión ya tomada
+cms_locale: pt-BR
+editorial_variant: Brazilian Portuguese
+og_locale: pt_BR
+
+commercial_scope:
+  primary: Brazil
+  secondary:
+    - Portugal
+    - Angola
+    - Mozambique
+    - Cabo Verde
+    - Guinea-Bissau
+    - São Tomé and Príncipe
+
+slug_policy: localized       # regla: alfabeto latino = localizado; no-latino = evaluar transliteración
+alphabet: latin
+
+regulatory_scope:
+  Brazil:
+    laws: [LGPD]
+    authority: ANPD
+    ai_framework:
+      name: "PL 2338/2023 (Marco Legal da IA)"
+      status: "em tramitação"   # nunca "em vigor" salvo verificación explícita con fecha
+      last_verified: "2026-07-26"
+  Portugal:
+    laws: [RGPD]
+    authority: [CNPD, ANACOM]   # CNPD = dados pessoais; ANACOM = AI Act, nunca fusionar
+    ai_framework:
+      name: "EU AI Act"
+      status: "aplicación progresiva, plena desde 2026-08-02"
+      last_verified: "2026-07-26"
+
+terminology:
+  training_data: "dados de treinamento"
+  local_quality_collapse: "colapso local da qualidade"
+  reviewer: "revisor"
+  evaluation_set: "conjunto de avaliação reservado e separado dos dados de treinamento"
+  score: "pontuação"          # nunca "score" suelto
+  behavioural_benchmarking: "benchmarking comportamental"
+
+style:
+  base: pt-BR
+  avoid_hybrid_portuguese: true
+  avoid_frontal_contrast: true   # regla aprendida: no "X não é Y", reformular
+  english_c_level_titles: true   # CRO/COO se mantienen en inglés, no se traducen
+
+native_review_required: false    # true para zh-Hans, ko, ja por defecto

@@ -1,0 +1,36 @@
+language: de
+inLanguage: de
+cms_locale: de-DE
+editorial_variant: Standard German
+og_locale: de_DE
+
+commercial_scope:
+  primary: Germany
+  secondary:
+    - Austria
+    - Switzerland (DE-speaking)
+
+slug_policy: localized
+alphabet: latin
+
+regulatory_scope:
+  Germany:
+    laws: [DSGVO]
+    authority: BfDI
+    ai_framework:
+      name: "EU AI Act"
+      status: "aplicación progresiva, plena desde 2026-08-02"
+      last_verified: "2026-07-26"
+
+terminology:
+  training_data: "KI-Trainingsdaten"
+  local_quality_collapse: "lokaler Qualitätseinbruch"
+  behavioural_benchmarking: "verhaltensbezogenes Benchmarking"
+  # "Score"/"Gesamtscore" es anglicismo aceptado en alemán de negocio, no se marca como residual
+
+style:
+  base: de-DE
+  avoid_frontal_contrast: true
+  english_c_level_titles: true
+
+native_review_required: false

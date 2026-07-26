@@ -1,0 +1,35 @@
+language: zh-Hans
+inLanguage: zh-Hans
+cms_locale: zh-CN
+editorial_variant: Simplified Chinese (Mainland)
+og_locale: zh_CN
+
+commercial_scope:
+  primary: China (Mainland)
+  secondary: []
+
+# Evidencia real (fixture zh-hans): el slug publicado es
+# "multilingual-ai-training-data-provider-criteria" — inglés, misma decisión
+# de transliteración que ko.
+slug_policy: transliterated_to_english
+alphabet: non-latin
+
+regulatory_scope:
+  China:
+    laws: [PIPL]
+    authority: CAC
+    ai_framework:
+      name: "Interim Measures for Generative AI Services"
+      status: "vigente"
+      last_verified: "2026-07-26"
+
+terminology:
+  training_data: "AI训练数据"
+  local_quality_collapse: "局部质量崩塌"
+  behavioural_benchmarking: "行为基准测试"
+
+style:
+  base: zh-Hans
+  english_c_level_titles: true   # cargos mantenidos en inglés en el fixture zh-hans (首席技术官（CTO）)
+
+native_review_required: true

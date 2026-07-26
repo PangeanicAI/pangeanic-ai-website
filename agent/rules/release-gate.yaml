@@ -1,0 +1,37 @@
+# Tabla de bloqueo de ReleaseGate. Ver SPEC.md 5.6 y la nota de tracking code
+# (seccion "Tracking code presente" del spec, justo antes de la seccion 7).
+#
+# Cada entrada es un check booleano (o "stub" si el modulo que lo produce
+# todavia no esta construido en esta pasada -- regulatory_verifier.py y
+# asset_synchronizer.py quedan para la 2a iteracion, ver START_HERE.md).
+checks:
+  content_complete:
+    source: html_to_content_migrator.file_written is not None
+    stub: false
+  terminology_clean:
+    source: terminology_controller.check_all() status == clean para ese locale
+    stub: false
+  regulation_verified:
+    source: regulatory_verifier.py (NO construido esta pasada)
+    stub: true
+  structure_aligned:
+    source: structural_comparator.matches_master
+    stub: false
+  metadata_complete:
+    source: html_to_content_migrator.frontmatter_fields_missing == []
+    stub: false
+  assets_complete:
+    source: asset_synchronizer.py (NO construido esta pasada)
+    stub: true
+  hubspot_tracking_present:
+    source: published_page_auditor.py (script HubSpot en <head>)
+    stub: false   # el modulo existe, pero solo aplica una vez hay pagina publicada en Astro
+
+native_review_default_by_locale:
+  ja: required
+  ko: required
+  zh-hans: required
+  # resto de locales: not_applicable salvo que el perfil del locale diga lo contrario
+
+# Regla dura: ninguna version se marca cerrada si status != "approved".
+close_only_if_status: approved

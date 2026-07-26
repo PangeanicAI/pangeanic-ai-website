@@ -1,0 +1,5 @@
+# Registro central de translationKey compartidos entre las 9 versiones de un mismo
+# artículo. Ver SPEC.md sección 4.1 y 5.7. Clave = slug canónico en inglés (la
+# versión EN, idioma raíz); valor = translationKey usado en el frontmatter de las
+# 9 versiones de ese artículo.
+7-criteria-for-choosing-multilingual-ai-training-data-services-for-custom-models: "7-criteria-multilingual-ai-training-data"

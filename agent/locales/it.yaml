@@ -1,0 +1,37 @@
+language: it
+inLanguage: it
+cms_locale: it-IT
+editorial_variant: Standard Italian
+og_locale: it_IT
+
+commercial_scope:
+  primary: Italy
+  secondary:
+    - Switzerland (IT-speaking)
+
+slug_policy: localized
+alphabet: latin
+
+regulatory_scope:
+  Italy:
+    laws: [GDPR]
+    authority: Garante Privacy
+    ai_framework:
+      name: "EU AI Act"
+      status: "aplicación progresiva, plena desde 2026-08-02"
+      last_verified: "2026-07-26"
+
+terminology:
+  training_data: "dati di addestramento IA"
+  local_quality_collapse: "crollo locale della qualità"
+  behavioural_benchmarking: "benchmarking comportamentale"
+
+style:
+  base: it-IT
+  avoid_frontal_contrast: true
+  english_c_level_titles: true
+
+# Nota histórica: la versión italiana original tenía un bug de inventario de FAQ
+# (una pregunta menos que el resto de locales), ya corregido en el fixture actual.
+# structural_comparator.py es el que debe cazar esto automáticamente si reaparece.
+native_review_required: false

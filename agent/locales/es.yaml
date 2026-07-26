@@ -1,0 +1,35 @@
+language: es
+inLanguage: es
+cms_locale: es-ES
+editorial_variant: Peninsular Spanish
+og_locale: es_ES
+
+commercial_scope:
+  primary: Spain
+  secondary:
+    - Mexico
+    - Latin America (non pt-BR)
+
+slug_policy: localized
+alphabet: latin
+
+regulatory_scope:
+  Spain:
+    laws: [RGPD, LOPDGDD]
+    authority: AEPD
+    ai_framework:
+      name: "EU AI Act"
+      status: "aplicación progresiva, plena desde 2026-08-02"
+      last_verified: "2026-07-26"
+
+terminology:
+  training_data: "datos de entrenamiento de IA"
+  local_quality_collapse: "colapso local de calidad"
+  behavioural_benchmarking: "benchmarking de comportamiento"
+
+style:
+  base: es-ES
+  avoid_frontal_contrast: true
+  english_c_level_titles: true
+
+native_review_required: false

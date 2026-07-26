@@ -1,0 +1,36 @@
+language: ja
+inLanguage: ja
+cms_locale: ja-JP
+editorial_variant: Standard Japanese
+og_locale: ja_JP
+
+commercial_scope:
+  primary: Japan
+  secondary: []
+
+# Evidencia real (fixture ja): el slug se mantiene en caracteres nativos
+# ("多言語ai学習データサービスの選び方"), no transliterado.
+slug_policy: localized
+alphabet: non-latin
+
+regulatory_scope:
+  Japan:
+    laws: [APPI]
+    authority: PPC
+    ai_framework:
+      name: "AI Guidelines for Business (METI/soft-law)"
+      status: "directrices no vinculantes, sin marco horizontal vinculante"
+      last_verified: "2026-07-26"
+
+terminology:
+  training_data: "AI学習データ"
+  local_quality_collapse: "ローカル品質崩壊"
+  behavioural_benchmarking: "振る舞いベンチマーキング"
+
+style:
+  base: ja-JP
+  english_c_level_titles: false   # los cargos aparecen localizados en el fixture ja (最高技術責任者 CTO etc.)
+
+# CJK: bug conocido de cálculo de reading time en HubSpot con CJK — ver
+# readingTimeOverride en el frontmatter (5.7 / 4.1).
+native_review_required: true

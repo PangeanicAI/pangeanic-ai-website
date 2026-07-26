@@ -1,0 +1,27 @@
+# Estructura esperada, derivada de la versión EN (master) de los 9 fixtures
+# ya aprobados -- no de los números orientativos del texto del spec, que son
+# aproximados. Ver SPEC.md 5.2 y START_HERE.md ("si el comparador encuentra
+# algo que el fixture aprobado no debería tener, es un bug del módulo").
+expected_structure:
+  h2_count: 10
+  h3_count: 18
+  criteria_li_count: 7      # <li> del primer <ol> ("Quick guide: 7 criteria...")
+  table_rows: 8             # filas de datos de la tabla comparativa (sin cabecera)
+  faq_count: 11             # <h3> dentro de la sección del último <h2> (FAQ)
+  internal_links: 23        # informativo -- ver "informational_elements" abajo
+
+# Elementos cuyo recuento debe coincidir EXACTAMENTE con el master para que
+# matches_master sea true.
+strict_elements:
+  - h2_count
+  - h3_count
+  - criteria_li_count
+  - table_rows
+  - faq_count
+
+# Elementos que se cuentan y se reportan, pero cuya variación NO bloquea
+# matches_master: los 9 fixtures ya aprobados tienen recuentos de enlaces
+# internos distintos entre sí (21-23) porque algunas traducciones añaden o
+# quitan una referencia -- es una variación editorial legítima, no un bug.
+informational_elements:
+  - internal_links

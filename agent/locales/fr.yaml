@@ -1,0 +1,37 @@
+language: fr
+inLanguage: fr
+cms_locale: fr-FR
+editorial_variant: Metropolitan French
+og_locale: fr_FR
+
+commercial_scope:
+  primary: France
+  secondary:
+    - Belgium
+    - Switzerland
+    - Luxembourg
+
+slug_policy: localized
+alphabet: latin
+
+regulatory_scope:
+  France:
+    laws: [RGPD]
+    authority: CNIL
+    ai_framework:
+      name: "EU AI Act"
+      status: "aplicación progresiva, plena desde 2026-08-02"
+      last_verified: "2026-07-26"
+
+terminology:
+  training_data: "données d'entraînement IA"
+  local_quality_collapse: "effondrement local de la qualité"
+  behavioural_benchmarking: "benchmarking comportemental"
+  # "score" es préstamo aceptado en francés (uso corriente), no se marca como residual
+
+style:
+  base: fr-FR
+  avoid_frontal_contrast: true
+  english_c_level_titles: true
+
+native_review_required: false
