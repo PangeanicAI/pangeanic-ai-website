@@ -1,7 +1,7 @@
 # Pangeanic AI
 ## Multilingual AI, AI Data Operations, Language Technologies & Sovereign AI
 
-> Building enterprise AI systems with multilingual data, language technologies, document intelligence, model alignment and AI infrastructure.
+> Multilingual AI Data Operations for trusted data, developer tools, model evaluation, language technologies and sovereign deployment.
 
 ---
 
@@ -28,9 +28,11 @@
 
 # About Pangeanic
 
-Pangeanic is a language technology and artificial intelligence company specializing in multilingual AI systems, AI training data, enterprise NLP, machine translation, AI Data Operations, document intelligence and sovereign AI initiatives.
+Pangeanic builds multilingual AI systems and developer tools for trusted data pipelines, model evaluation, language processing and sovereign deployment.
 
-The company supports enterprises, governments, research institutions and AI labs with scalable AI infrastructure, multilingual datasets and human-in-the-loop AI workflows.
+Our work spans multilingual and multimodal data collection, speech and video datasets, annotation workflows, human evaluation, model alignment, machine translation, document AI, anonymization, terminology management and secure AI infrastructure.
+
+We publish tools, models, datasets, integrations and technical resources for developers, researchers and organizations building reliable AI across languages.
 
 ---
 
